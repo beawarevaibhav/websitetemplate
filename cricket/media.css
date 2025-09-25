@@ -1,0 +1,55 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.logo img{
+    height: 50px;
+    width: 40px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    background: #833AB4;
+background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+}
+.logo{
+    display: flex;
+    flex: 1;
+}
+.navbar ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    
+}
+.navbar{
+    display: flex;
+    justify-content: center;
+    flex: 2;
+}
+
+.icon{
+    display: none;
+}
+section{
+  
+    margin-top: 2px;
+    border: 2px solid black;
+   
+}
+@media (max-width:600px){
+.navbar{
+    display: none;
+}
+.logo{
+    color: blue;
+
+}
+.icon{
+    color: black;
+    display: flex;
+
+}
+
+}

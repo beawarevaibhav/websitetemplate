@@ -1,0 +1,269 @@
+    * {
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+    }
+   
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.5;
+    }
+
+    /* Navbar */
+     .icon img{
+        height: 74px;
+        width:87px;
+    }
+    .navbar {
+      background-color: brown;
+      padding: 10px;
+      display: flex;
+    
+    }
+    .head {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding-left: 36%;
+    }
+    .head ul {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      list-style: none;
+      flex-wrap: wrap;
+    }
+    .head ul li {
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .icon img {
+      height: 40px;
+      width: auto;
+    }
+
+    /* Section border */
+    section {
+      border: 3px solid rgb(165, 168, 59);
+    }
+
+    /* Hero Section */
+    .pic {
+      background-image: url("durga maa pic.jpeg");
+      background-size: cover;
+      background-position: center;
+      height: 50vh;
+      opacity: 0.7;
+      color: rgb(10, 61, 246);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align:start;
+      padding-left:30px;
+    }
+    .pic .h2{
+        padding-right: 200px;
+    }
+    .pic p {
+      margin-top: 5px;
+      padding-right: 240px;
+    }
+    .pic button {
+      margin-top: 10px;
+      background-color: yellow;
+      border: none;
+      padding: 8px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-right: 240px;
+    }
+
+    /* Welcome Section */
+    .para {
+      background-color: rgb(225, 215, 202);
+      padding: 20px;
+      text-align: center;
+    }
+    .welcome h2 {
+      margin-bottom: 10px;
+    }
+    .welcome p {
+      font-style: italic;
+      margin: 10px 0;
+    }
+    .para button {
+      margin-top: 15px;
+      background-color: aqua;
+      padding: 7px 15px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    /* Back Section */
+    .back {
+      background-color: rgba(51, 34, 34, 0.911);
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .img {
+      display: flex;
+      justify-content: center;
+      margin: 20px 0;
+    }
+    .img img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+    .text p {
+      margin: 10px auto;
+      max-width: 700px;
+      font-style: italic;
+    }
+
+    /* Para2 */
+    .para2 {
+      background-color: rgb(141, 180, 215);
+      padding: 20px;
+      text-align: center;
+      font-style: italic;
+      color: #e30d0d;
+    }
+
+    /* Back image */
+    .backimg {
+      background-image: url("https://i.ytimg.com/vi/PA_qqYdw2LM/maxresdefault.jpg");
+      background-size: cover;
+      background-position: center;
+      height: 400px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .text1 {
+      text-align: center;
+      color: blue;
+    }
+    .text1 button {
+      margin-top: 10px;
+      padding: 8px 15px;
+      border: none;
+      background: yellow;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    /* Wisdom Cards */
+    .heading2 {
+      text-align: center;
+      margin: 30px 0 10px 0;
+    }
+    .wisdom {
+      padding: 20px;
+      background-color: #dabcbc;
+    }
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      justify-content: center;
+    }
+    .image-card {
+      position: relative;
+    }
+    .image-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .image-card .card {
+      background: #917575;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      margin-top: -30px;
+      text-align: left;
+    }
+    .image-card .card h3 {
+      margin-bottom: 10px;
+      font-size: 18px;
+    }
+    .image-card .card p {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 10px;
+    }
+    .image-card .card a {
+      color: #f57c00;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    /* Navratri Gallery */
+    .navratri {
+      background-color: rgb(105, 34, 34);
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .gallery {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 45px;
+      margin: 15px 0;
+    }
+    .gallery img {
+      max-width: 150px;
+      border-radius: 5px;
+    }
+    .text2 {
+      display: flex;
+      justify-content: center;
+      gap: 100px;
+      flex-wrap: wrap;
+    }
+
+    
+       /* MEDIA QUERIES */
+
+    @media (max-width: 768px) {
+      .pic {
+        height: 40vh;
+      }
+      .pic h1 {
+        font-size: 1.8rem;
+      }
+      .text p {
+        font-size: 14px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .head {
+        flex-direction: column;
+        gap: 10px;
+      }
+      .head ul {
+        flex-direction: column;
+        gap: 10px;
+      }
+      .pic h1 {
+        font-size: 1.5rem;
+      }
+      .card-container {
+        grid-template-columns: 1fr;
+      }
+      .text2 {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+    
+  

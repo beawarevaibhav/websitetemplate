@@ -1,0 +1,117 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+
+body{
+  background: #020024;
+background: radial-gradient(circle,rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 46%, rgba(0, 212, 255, 1) 79%);
+}
+.heading img{
+    width: auto;
+    height: 500px;
+    
+}
+.heading{
+    background-image: url(https://images.indianexpress.com/2015/01/india-at-world-cup_reuters.jpg);
+ 
+  
+}
+.heading h1{
+    color: rgb(243, 242, 241);
+ 
+    padding-top: 200px;
+   margin-left: 35PX;
+}
+.heading p{
+    color: rgb(19, 227, 99);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+.subheading{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    opacity: 0.7;
+}
+.heading h1{
+    color: blueviolet;
+}
+.midle img{
+height: 300px;
+width: auto;
+padding-top: 20px;
+padding-left: 120px;
+}
+.submidle h1{
+    color: rgb(17, 235, 235);
+    margin-left: 12px;
+    padding-top: 100px;
+}
+.midle{
+    display: flex;
+}
+.submidle p{
+    color: burlywood;
+    margin-left:12px ;
+}
+.virat{
+    display: flex;
+     margin-top: 17px;
+}
+/* .image{
+    display: flex;
+    position: relative;
+} */
+.image img{
+    height: 300px;
+    /* margin-left: 700px; */
+  
+}
+.heading2{
+    color: aqua;
+    display: flex;
+    gap: 7px;
+   
+   
+}
+
+/* .virat{
+    display: flex;
+} */
+ .nitesh h1{
+    color: chocolate;
+ }
+
+.para p{ 
+    color: white;
+    margin-top: 63px;
+  margin-left: -211px;
+    width: 1000px;
+}
+
+.services{
+
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  justify-content: center;
+
+  margin-left: 180px;
+  margin-top: 40px;
+  column-gap: 12px;
+  row-gap: 20px;
+}
+.box{
+    height: 120px;
+    width: 200px;
+    background: #9db2c2;
+background: linear-gradient(90deg,rgba(157, 178, 194, 1) 14%, rgba(60, 102, 78, 1) 45%, rgba(138, 130, 67, 1) 92%);
+}
+.footer{
+    background-image: url(https://en-media.thebetterindia.com/uploads/2017/12/team2.jpg);
+    height: 700px;
+    width: auto;
+    background-repeat: no-repeat;
+    
+}
